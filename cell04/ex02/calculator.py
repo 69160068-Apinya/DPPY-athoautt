@@ -1,0 +1,7 @@
+number = int(input("Give me the first number:"))
+second = int(input("Give me the second number:"))
+print("Thankyou!")
+print(f"{number + second}")
+print(f"{number - second}")
+print(f"{number / second}")
+print(f"{number * second}")
